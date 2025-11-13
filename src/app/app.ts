@@ -10,4 +10,12 @@ import { Button } from 'primeng/button';
 })
 export class App {
   protected readonly title = signal('beamful');
+
+  toggleDarkMode() {
+    const element = document.querySelector('html');
+    if (element instanceof HTMLElement) {
+      element.classList.toggle('app-dark');
+    }
+  }
+
 }
