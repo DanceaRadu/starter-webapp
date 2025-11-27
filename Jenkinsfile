@@ -2,7 +2,7 @@ pipeline {
     agent any
     environment {
         DOCKER_CREDENTIALS_ID = 'docker-credentials'
-        IMAGE_NAME = 'gonemesis/beamful'
+        IMAGE_NAME = 'gonemesis/starter-webapp'
     }
     stages {
       stage('Build') {

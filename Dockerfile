@@ -12,7 +12,7 @@ RUN npm run build --configuration=production
 
 FROM nginx:alpine
 
-COPY --from=build /app/dist/beamful/browser /usr/share/nginx/html
+COPY --from=build /app/dist/starter-webapp/browser /usr/share/nginx/html
 
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 

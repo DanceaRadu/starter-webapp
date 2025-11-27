@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "beamful": {
+    "starter-webapp": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -68,10 +68,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "beamful:build:production"
+              "buildTarget": "starter-webapp:build:production"
             },
             "development": {
-              "buildTarget": "beamful:build:development"
+              "buildTarget": "starter-webapp:build:development"
             }
           },
           "defaultConfiguration": "development"
